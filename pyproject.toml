@@ -1,0 +1,25 @@
+[project]
+name = "explore-langgraph"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "grandalf>=0.8",
+    "ipython>=9.5.0",
+    "langchain-community>=0.3.29",
+    "langchain-core>=0.3.76",
+    "langchain-openai>=0.3.33",
+    "langgraph>=0.6.7",
+    "langgraph-checkpoint-sqlite>=2.0.11",
+    "langgraph-cli[inmem]>=0.4.2",
+    "langgraph-prebuilt>=0.6.4",
+    "langgraph-sdk>=0.2.8",
+    "langsmith>=0.4.29",
+    "notebook>=7.4.5",
+    "pillow>=11.3.0",
+    "pyppeteer>=2.0.0",
+    "tavily-python>=0.7.12",
+    "trustcall>=0.0.39",
+    "wikipedia>=1.4.0",
+]
